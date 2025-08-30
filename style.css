@@ -1,0 +1,141 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #F5F5DC;
+    color: #8B4513;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #D2B48C;
+    color: #FFFFFF;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #8B4513 3px solid;
+}
+
+header a {
+    color: #FFFFFF;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+header ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    float: right;
+    margin-top: 10px;
+}
+
+header li {
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header #branding {
+    float: left;
+}
+
+header #branding h1 {
+    margin: 0;
+}
+
+header .highlight,
+header .current a {
+    color: #8B4513;
+    font-weight: bold;
+}
+
+.main-content {
+    position: relative; /* Added for positioning child elements */
+    padding: 20px;
+    background: #FFFFFF;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Decorative Images */
+.profile-decoration {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 80px;
+    height: auto;
+}
+
+.kemampuan-decoration {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 60px;
+    height: auto;
+    transform: rotate(15deg);
+}
+
+.page-title {
+    color: #8B4513;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-content img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Menjaga agar gambar tidak gepeng */
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.job {
+    margin-bottom: 20px;
+    border-left: 5px solid #D2B48C;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 5px;
+}
+
+footer {
+    background: #D2B48C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+}
+
+.grid-item {
+    text-align: center;
+}
+
+.education-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.experience-decoration {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 80px;
+    height: auto;
+}
